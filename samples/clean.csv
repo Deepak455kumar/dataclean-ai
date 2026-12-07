@@ -1,0 +1,4 @@
+Item,Region,Date,Revenue,Active
+Pencil,North,2026-04-15,12.50,true
+Ruler,South,2026-04-16,7.20,false
+Notebook,West,2026-04-17,19,true

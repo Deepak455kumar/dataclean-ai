@@ -1,0 +1,5 @@
+Item,Revenue,Active,Region
+Pencil,12.50,true,North
+Ruler,0,false,
+Notebook,,true,"   "
+Pen,5.25,,South
