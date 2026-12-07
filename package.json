@@ -1,0 +1,29 @@
+{
+  "name": "dataclean-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "generate:sample": "node scripts/generate-sample.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "papaparse": "^5.5.3",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "vitest": "^4.1.0",
+    "@playwright/test": "^1.58.0"
+  }
+}
